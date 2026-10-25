@@ -1,5 +1,3 @@
-# Installation
-
 > Choose the installation route that matches your goal. The v2 development branch is **not** a stable production release.
 
 **Wiki navigation:** [Home](Home) · [Getting Started](Getting-Started) · [CLI Reference](CLI-Reference)
